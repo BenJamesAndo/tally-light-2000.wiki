@@ -2,7 +2,7 @@ Welcome to the Smart-Program-Tally-Light wiki!
 
 Setup guide
 
-1. Download the latest release from the [Releases](https://github.com/BenJamesAndo/Smart-Program-Tally-Light/releases)
+1. Download the latest release from the [Releases](../../releases)
 2. Navigate to https://web.esphome.io
 3. Plug in your M5 Atom Matrix into your computer
 4. Click Connect and select your device
