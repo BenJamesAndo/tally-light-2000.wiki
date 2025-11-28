@@ -1,4 +1,4 @@
-Welcome to the Behue Tally Light wiki!
+Welcome to the Tally Light 2000 wiki!
 
 Setup Guide
 =================================================================================
